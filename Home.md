@@ -12,7 +12,7 @@ Welcome to the PSMoveSteamVRBridge wiki!
 
 All of the steps in the video are also listed in the following section, but it's probably best to watch the video first to get a sense of what's involved.
 
-# Initial PSMoveService Setup
+# PSMoveService Setup
 The following sections outline how to setup the PSMoveService for use on Win10.
 
 1. [Hardware-Purchase-List](https://github.com/cboulay/PSMoveService/wiki/Hardware-Purchase-List)
