@@ -60,7 +60,7 @@ The following SteamVR buttons are available to map to:
   * "axis_3"
   * "axis_4"
 
-The button re-mappings need to be in their own "psmove" section. This is the default button mapping:
+The PSMove button re-mappings need to be in their own "psmove" section. This is the default button mapping:
 
 ```
    "psmove" : {
@@ -74,6 +74,27 @@ The button re-mappings need to be in their own "psmove" section. This is the def
       "select" : "button_9",
       "start" : "button_10"
    },
+```
+
+### PSNavi to SteamVR Button Mapping
+If you have setup a PSNavi controller using these [instructions](https://github.com/cboulay/PSMoveService/wiki/PSNavi-Setup) you can setup PSNavi button mappings.
+Once a PSNavi is assigned to a PSMove controller button pressed on the PSNavi will get sent to the PSMove controller in SteamVR. As far as SteamVR is concerned it will be as if the PSMove controller has all the buttons that the PSNavi has: 
+
+```
+   "psnavi_button" : {
+      "l1" : "grip",
+      "l2" : "trigger",   
+      "l3" : "touchpad",
+      "circle" : "application_menu",
+      "cross" : "system",
+      "trigger" : "trigger"   
+   },
+   "psnavi_touchpad" : {
+      "dpad_down" : "touchpad_down",
+      "dpad_left" : "touchpad_left",
+      "dpad_right" : "touchpad_right",
+      "dpad_up" : "touchpad_up"   
+   },  
 ```
 
 ### Virtual Touchpad
