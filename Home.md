@@ -23,7 +23,7 @@ The following sections outline how to setup the PSMoveService for use on Win10 o
 5. [PSMove Magnetometer Calibration](https://github.com/cboulay/PSMoveService/wiki/PSMove-Magnetometer-Calibration)
 6. [Color Filter Calibration](https://github.com/cboulay/PSMoveService/wiki/Color-Filter-Calibration)
 7. [Tracker Pose Calibration](https://github.com/cboulay/PSMoveService/wiki/Tracker-Pose-Calibration)
-9. [[PSNavi Setup]]
+9. [PSNavi Setup](https://github.com/cboulay/PSMoveService/wiki/PSNavi-Setup)
 10. [PSVR Positional Tracking setup](https://github.com/cboulay/PSMoveService/wiki/PSVR-Positional-Tracking-setup)
 
 # Troubleshooting
