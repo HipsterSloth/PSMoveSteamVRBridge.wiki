@@ -34,7 +34,8 @@ Unless you are creating or testing changes to PSMoveService, you probably just w
 ### Initial Setup Script (using local PSMoveService build)
 If you do in fact want to build against a locally build PSMoveService then make sure to follow the PSMoveService [build setup instructions](https://github.com/cboulay/PSMoveService/wiki/Building-from-source) first. After you have built PSMoveService, you'll need a .zip file containing the build files structured the same way the release .zips are structured:
 
-`PSMoveService-v0.9alphaX_Y_Z.zip`
+```
+[PSMoveService-v0.9alphaX_Y_Z.zip]
   * Win64/
     * bin/
       * assets/
@@ -45,7 +46,7 @@ If you do in fact want to build against a locally build PSMoveService then make 
       * ...
     * lib/
       * PSMoveClient_CAPI.lib
-
+```
 
 1. Run the `scripts\msvc\InitialSetupLocalPSM_X64.bat` Batch Script
     * It will ask you for the folder containing the PSMoveServive build zip.
