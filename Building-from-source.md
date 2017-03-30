@@ -57,10 +57,10 @@ If you do in fact want to build against a locally build PSMoveService then make 
 ### Build
 
 1. Open <path_to_repo>\build\PSMoveSteamVRBridge.sln
-1. Change to "Release" configuration
-1. Rt-click on the PSMoveService External project and build
-  * This will download a PSMoveService release into the /deps folder
-1. Rt-click on the PSMoveSteamVRBridge solution and build (or do a "Build All..." from the build menu)
+2. Change to "Release" configuration
+3. Rt-click on the PSMoveService External project and build
+    * This will download a PSMoveService release into the /deps folder
+4. Rt-click on the PSMoveSteamVRBridge solution and build (or do a "Build All..." from the build menu)
     
 ## <a name="Mac-OS">Mac OS</a>
 
