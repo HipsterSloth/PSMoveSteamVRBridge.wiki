@@ -30,5 +30,10 @@ Once PSMoveService is setup, you can actually configure and install the SteamVR 
 
 [[Steam-VR-Setup]]
 
+# Virtual Controller Setup
+If you want to use virtual controllers as wall, you can follow the instructions here:
+
+[[Virtual-Controller-Setup]]
+
 # Troubleshooting
 [[Troubleshooting-(Windows)]]
