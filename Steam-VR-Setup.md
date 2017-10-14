@@ -189,6 +189,16 @@ Sometimes you may want to turn off rumble (Typically for debugging purposes). Th
    },
 ```
 
+### Throwing Power
+Sometimes you may want to be able to throw objects further (or make it more difficult to throw objects). This can be done with the "linear_velocity_exponent" and "linear_velocity_multiplier" flags:
+
+```
+   "psmove_settings" : {
+      "linear_velocity_exponent" : 0.0, 
+      "linear_velocity_multiplier" : 1.0
+   },
+```
+
 ### Example steamvr.vrsettings
 Here is what my steamvr.vrsettings file looks like. You don't need to mirror this, but just make sure the "activateMultipleDrivers" option and "psmove" section are in the right place. **Be sure to mind your commas. I strongly recommend pasting your settings file at [JSONLint.com](http://jsonlint.com/) to make sure you didn't mess up the formatting. I put this in bold because I just messed this up myself.** 
 
