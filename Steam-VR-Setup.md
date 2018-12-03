@@ -103,11 +103,11 @@ There are legacy bindings used by default defined here:
 ### Controller Model Offsets
 There are some game where you want to offset the controller position. This can happen in particular for games where you need one controller to get close to another controller. The most common case is to extend the controller position along the controllers +Y axis like so:
 
-    [[images/ControllerExtendY.png]]
+[[images/ControllerExtendY.png]]
 
 The other case is extending the controller along the +Z axis like so:
 
-    [[images/ControllerExtendZ.jpg]]
+[[images/ControllerExtendZ.jpg]]
 
 These can be done with the `psmove_extend_y` and `psmove_extend_z` values in the `psmove_settings` section. Units are in meters.
 
@@ -121,7 +121,7 @@ These can be done with the `psmove_extend_y` and `psmove_extend_z` values in the
 ### HMD Controller (3rd controller) filtering
 Some people use a third psmove controller for head tracking (GearVR or Cardboard) in conjunction with FreePIE. In this instance you don't want SteamVR to use the controller used for the HMD since some games will arbitrarily pick a controller to use for a hand. If this is a case for you, you can use `filter_virtual_hmd_serial` in `%appdata/PSMoveSteamVRBridgeConfig.json%` to tell SteamVR to ignore a controller with a given serial number. The "serial number" is actually the Bluetooth MAC address of the controller. You can find the serial number for a given controller in the controller settings page
 
-    [[images/Controller_MAC_Address.jpg]]
+[[images/Controller_MAC_Address.jpg]]
 
 You can then put this serial number into the steamvr.vrsettings block:
 
