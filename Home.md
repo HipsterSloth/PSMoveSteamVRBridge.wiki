@@ -30,6 +30,8 @@ Once PSMoveService is setup, you can actually configure and install the SteamVR 
 
 [[Steam-VR-Setup]]
 
+[[Legacy-Steam-VR-Setup]] (v1.5.1 and earlier)
+
 # Virtual Controller Setup
 If you want to use virtual controllers as wall, you can follow the instructions here:
 
